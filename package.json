@@ -1,0 +1,32 @@
+{
+  "name": "rekonsiliasi-satlinmas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Aplikasi Pelaksanaan Rakor, Daftar Hadir, Kelengkapan Data, dan Progres Rekonsiliasi SK Satlinmas - Satpol PP Kab. Tangerang",
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.js",
+    "dev:client": "vite",
+    "build": "tsc -b && vite build",
+    "build:gas": "tsc -b && vite build && node scripts/build-gas.mjs",
+    "start": "node server/index.js",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "lucide-react": "^1.39.0",
+    "multer": "^1.4.5-lts.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@vitejs/plugin-react": "^6.1.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.2"
+  }
+}

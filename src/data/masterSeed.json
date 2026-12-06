@@ -1,0 +1,557 @@
+{
+  "wilayah": [
+    {
+      "id": 1,
+      "roman": "I",
+      "name": "Wilayah I",
+      "date_iso": "2026-12-07",
+      "date_label": "Senin, 7 Desember 2026",
+      "time_label": "08.00 WIB s.d. selesai",
+      "venue": "Aula GSG Kecamatan Cikupa"
+    },
+    {
+      "id": 2,
+      "roman": "II",
+      "name": "Wilayah II",
+      "date_iso": "2026-12-08",
+      "date_label": "Selasa, 8 Desember 2026",
+      "time_label": "08.00 WIB s.d. selesai",
+      "venue": "Aula Kecamatan Pagedangan"
+    },
+    {
+      "id": 3,
+      "roman": "III",
+      "name": "Wilayah III",
+      "date_iso": "2026-12-09",
+      "date_label": "Rabu, 9 Desember 2026",
+      "time_label": "08.00 WIB s.d. selesai",
+      "venue": "Aula Kecamatan Sindang Jaya"
+    },
+    {
+      "id": 4,
+      "roman": "IV",
+      "name": "Wilayah IV",
+      "date_iso": "2026-12-10",
+      "date_label": "Kamis, 10 Desember 2026",
+      "time_label": "08.00 WIB s.d. selesai",
+      "venue": "Aula Kecamatan Rajeg"
+    },
+    {
+      "id": 5,
+      "roman": "V",
+      "name": "Wilayah V",
+      "date_iso": "2026-12-11",
+      "date_label": "Jumat, 11 Desember 2026",
+      "time_label": "08.00 WIB s.d. selesai",
+      "venue": "Aula Kecamatan Sepatan Timur"
+    }
+  ],
+  "kecamatan": [
+    {
+      "id": "cikupa",
+      "name": "Cikupa",
+      "wilayah_id": 1,
+      "desk_number": 1,
+      "villages": [
+        { "name": "Bitung Jaya", "jenis": "Desa" },
+        { "name": "Bojong", "jenis": "Desa" },
+        { "name": "Budi Mulya", "jenis": "Desa" },
+        { "name": "Bunder", "jenis": "Kelurahan" },
+        { "name": "Cibadak", "jenis": "Desa" },
+        { "name": "Cikupa", "jenis": "Desa" },
+        { "name": "Dukuh", "jenis": "Desa" },
+        { "name": "Pasir Gadung", "jenis": "Desa" },
+        { "name": "Pasir Jaya", "jenis": "Desa" },
+        { "name": "Sukadamai", "jenis": "Desa" },
+        { "name": "Sukamulya", "jenis": "Kelurahan" },
+        { "name": "Sukanagara", "jenis": "Desa" },
+        { "name": "Talaga", "jenis": "Desa" },
+        { "name": "Talagasari", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "tigaraksa",
+      "name": "Tigaraksa",
+      "wilayah_id": 1,
+      "desk_number": 2,
+      "villages": [
+        { "name": "Bantar Panjang", "jenis": "Desa" },
+        { "name": "Cileles", "jenis": "Desa" },
+        { "name": "Cisereh", "jenis": "Desa" },
+        { "name": "Kadu Agung", "jenis": "Kelurahan" },
+        { "name": "Margasari", "jenis": "Desa" },
+        { "name": "Matagara", "jenis": "Desa" },
+        { "name": "Pasir Bolang", "jenis": "Desa" },
+        { "name": "Pasir Nangka", "jenis": "Desa" },
+        { "name": "Pematang", "jenis": "Desa" },
+        { "name": "Pete", "jenis": "Desa" },
+        { "name": "Sodong", "jenis": "Desa" },
+        { "name": "Tapos", "jenis": "Desa" },
+        { "name": "Tegalsari", "jenis": "Desa" },
+        { "name": "Tigaraksa", "jenis": "Kelurahan" }
+      ]
+    },
+    {
+      "id": "jambe",
+      "name": "Jambe",
+      "wilayah_id": 1,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Ancol Pasir", "jenis": "Desa" },
+        { "name": "Daru", "jenis": "Desa" },
+        { "name": "Jambe", "jenis": "Desa" },
+        { "name": "Kutruk", "jenis": "Desa" },
+        { "name": "Mekarsari", "jenis": "Desa" },
+        { "name": "Pasir Barat", "jenis": "Desa" },
+        { "name": "Ranca Buaya", "jenis": "Desa" },
+        { "name": "Sukamanah", "jenis": "Desa" },
+        { "name": "Taban", "jenis": "Desa" },
+        { "name": "Tipar Raya", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "solear",
+      "name": "Solear",
+      "wilayah_id": 1,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Cikareo", "jenis": "Desa" },
+        { "name": "Cikasungka", "jenis": "Desa" },
+        { "name": "Cikuya", "jenis": "Desa" },
+        { "name": "Cireundeu", "jenis": "Desa" },
+        { "name": "Munjul", "jenis": "Desa" },
+        { "name": "Pasanggrahan", "jenis": "Desa" },
+        { "name": "Solear", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "cisoka",
+      "name": "Cisoka",
+      "wilayah_id": 1,
+      "desk_number": 4,
+      "villages": [
+        { "name": "Bojong Loa", "jenis": "Desa" },
+        { "name": "Carenang", "jenis": "Desa" },
+        { "name": "Caringin", "jenis": "Desa" },
+        { "name": "Cempaka", "jenis": "Desa" },
+        { "name": "Cibugel", "jenis": "Desa" },
+        { "name": "Cisoka", "jenis": "Desa" },
+        { "name": "Jeungjing", "jenis": "Desa" },
+        { "name": "Karang Harja", "jenis": "Desa" },
+        { "name": "Selapajang", "jenis": "Desa" },
+        { "name": "Sukatani", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "panongan",
+      "name": "Panongan",
+      "wilayah_id": 1,
+      "desk_number": 4,
+      "villages": [
+        { "name": "Ciakar", "jenis": "Desa" },
+        { "name": "Mekar Bakti", "jenis": "Kelurahan" },
+        { "name": "Mekar Jaya", "jenis": "Desa" },
+        { "name": "Panongan", "jenis": "Desa" },
+        { "name": "Peusar", "jenis": "Desa" },
+        { "name": "Ranca Iyuh", "jenis": "Desa" },
+        { "name": "Ranca Kalapa", "jenis": "Desa" },
+        { "name": "Serdang Kulon", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "legok",
+      "name": "Legok",
+      "wilayah_id": 2,
+      "desk_number": 1,
+      "villages": [
+        { "name": "Babakan", "jenis": "Kelurahan" },
+        { "name": "Babat", "jenis": "Desa" },
+        { "name": "Bojongkamal", "jenis": "Desa" },
+        { "name": "Caringin", "jenis": "Desa" },
+        { "name": "Ciangir", "jenis": "Desa" },
+        { "name": "Cirarab", "jenis": "Desa" },
+        { "name": "Kemuning", "jenis": "Desa" },
+        { "name": "Legok", "jenis": "Desa" },
+        { "name": "Palasari", "jenis": "Desa" },
+        { "name": "Rancagong", "jenis": "Desa" },
+        { "name": "Serdang Wetan", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "pagedangan",
+      "name": "Pagedangan",
+      "wilayah_id": 2,
+      "desk_number": 2,
+      "villages": [
+        { "name": "Cicalengka", "jenis": "Desa" },
+        { "name": "Cihuni", "jenis": "Desa" },
+        { "name": "Cijantra", "jenis": "Desa" },
+        { "name": "Jatake", "jenis": "Desa" },
+        { "name": "Kadu Sirung", "jenis": "Desa" },
+        { "name": "Karang Tengah", "jenis": "Desa" },
+        { "name": "Lengkong Kulon", "jenis": "Desa" },
+        { "name": "Malang Nengah", "jenis": "Desa" },
+        { "name": "Medang", "jenis": "Kelurahan" },
+        { "name": "Pagedangan", "jenis": "Desa" },
+        { "name": "Situ Gadung", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "curug",
+      "name": "Curug",
+      "wilayah_id": 2,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Binong", "jenis": "Kelurahan" },
+        { "name": "Cukanggalih", "jenis": "Desa" },
+        { "name": "Curug Kulon", "jenis": "Kelurahan" },
+        { "name": "Curug Wetan", "jenis": "Desa" },
+        { "name": "Kadu", "jenis": "Desa" },
+        { "name": "Kadu Jaya", "jenis": "Desa" },
+        { "name": "Sukabakti", "jenis": "Kelurahan" }
+      ]
+    },
+    {
+      "id": "cisauk",
+      "name": "Cisauk",
+      "wilayah_id": 2,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Cibogo", "jenis": "Desa" },
+        { "name": "Cisauk", "jenis": "Kelurahan" },
+        { "name": "Dangdang", "jenis": "Desa" },
+        { "name": "Mekar Wangi", "jenis": "Desa" },
+        { "name": "Sampora", "jenis": "Desa" },
+        { "name": "Suradita", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "kelapa-dua",
+      "name": "Kelapa Dua",
+      "wilayah_id": 2,
+      "desk_number": 4,
+      "villages": [
+        { "name": "Bencongan", "jenis": "Kelurahan" },
+        { "name": "Bencongan Indah", "jenis": "Kelurahan" },
+        { "name": "Bojong Nangka", "jenis": "Kelurahan" },
+        { "name": "Curug Sangereng", "jenis": "Desa" },
+        { "name": "Kelapa Dua", "jenis": "Kelurahan" },
+        { "name": "Pakulonan Barat", "jenis": "Kelurahan" }
+      ]
+    },
+    {
+      "id": "balaraja",
+      "name": "Balaraja",
+      "wilayah_id": 3,
+      "desk_number": 1,
+      "villages": [
+        { "name": "Balaraja", "jenis": "Kelurahan" },
+        { "name": "Cangkudu", "jenis": "Desa" },
+        { "name": "Gembong", "jenis": "Desa" },
+        { "name": "Saga", "jenis": "Desa" },
+        { "name": "Sentul", "jenis": "Desa" },
+        { "name": "Sentul Jaya", "jenis": "Desa" },
+        { "name": "Sukamurni", "jenis": "Desa" },
+        { "name": "Talagasari", "jenis": "Desa" },
+        { "name": "Tobat", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "kresek",
+      "name": "Kresek",
+      "wilayah_id": 3,
+      "desk_number": 2,
+      "villages": [
+        { "name": "Jengkol", "jenis": "Desa" },
+        { "name": "Kemuning", "jenis": "Desa" },
+        { "name": "Koper", "jenis": "Desa" },
+        { "name": "Kresek", "jenis": "Desa" },
+        { "name": "Pasir Ampo", "jenis": "Desa" },
+        { "name": "Patrasana", "jenis": "Desa" },
+        { "name": "Rancailat", "jenis": "Desa" },
+        { "name": "Renged", "jenis": "Desa" },
+        { "name": "Talok", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "sindang-jaya",
+      "name": "Sindang Jaya",
+      "wilayah_id": 3,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Badak Anom", "jenis": "Desa" },
+        { "name": "Sindang Jaya", "jenis": "Desa" },
+        { "name": "Sindangasih", "jenis": "Desa" },
+        { "name": "Sindangpanon", "jenis": "Desa" },
+        { "name": "Sindangsono", "jenis": "Desa" },
+        { "name": "Sukaharja", "jenis": "Desa" },
+        { "name": "Wanakerta", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "sukamulya",
+      "name": "Sukamulya",
+      "wilayah_id": 3,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Benda", "jenis": "Desa" },
+        { "name": "Bunar", "jenis": "Desa" },
+        { "name": "Buniayu", "jenis": "Desa" },
+        { "name": "Kaliasin", "jenis": "Desa" },
+        { "name": "Kubang", "jenis": "Desa" },
+        { "name": "Merak", "jenis": "Desa" },
+        { "name": "Parahu", "jenis": "Desa" },
+        { "name": "Sukamulya", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "jayanti",
+      "name": "Jayanti",
+      "wilayah_id": 3,
+      "desk_number": 4,
+      "villages": [
+        { "name": "Cikande", "jenis": "Desa" },
+        { "name": "Dangdeur", "jenis": "Desa" },
+        { "name": "Jayanti", "jenis": "Desa" },
+        { "name": "Pabuaran", "jenis": "Desa" },
+        { "name": "Pangkat", "jenis": "Desa" },
+        { "name": "Pasir Gintung", "jenis": "Desa" },
+        { "name": "Pasir Muncang", "jenis": "Desa" },
+        { "name": "Sumur Bandung", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "gunung-kaler",
+      "name": "Gunung Kaler",
+      "wilayah_id": 3,
+      "desk_number": 4,
+      "villages": [
+        { "name": "Cibetok", "jenis": "Desa" },
+        { "name": "Cipaeh", "jenis": "Desa" },
+        { "name": "Gunung Kaler", "jenis": "Desa" },
+        { "name": "Kandawati", "jenis": "Desa" },
+        { "name": "Kedung", "jenis": "Desa" },
+        { "name": "Onyam", "jenis": "Desa" },
+        { "name": "Rancagede", "jenis": "Desa" },
+        { "name": "Sidoko", "jenis": "Desa" },
+        { "name": "Tamiang", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "rajeg",
+      "name": "Rajeg",
+      "wilayah_id": 4,
+      "desk_number": 1,
+      "villages": [
+        { "name": "Daon", "jenis": "Desa" },
+        { "name": "Jambu Karya", "jenis": "Desa" },
+        { "name": "Lembangsari", "jenis": "Desa" },
+        { "name": "Mekarsari", "jenis": "Desa" },
+        { "name": "Pangarengan", "jenis": "Desa" },
+        { "name": "Rajeg", "jenis": "Desa" },
+        { "name": "Rajeg Mulya", "jenis": "Desa" },
+        { "name": "Ranca Bango", "jenis": "Desa" },
+        { "name": "Sukamanah", "jenis": "Desa" },
+        { "name": "Sukasari", "jenis": "Desa" },
+        { "name": "Sukatani", "jenis": "Kelurahan" },
+        { "name": "Tanjakan", "jenis": "Desa" },
+        { "name": "Tanjakan Mekar", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "mauk",
+      "name": "Mauk",
+      "wilayah_id": 4,
+      "desk_number": 2,
+      "villages": [
+        { "name": "Banyu Asih", "jenis": "Desa" },
+        { "name": "Gunung Sari", "jenis": "Desa" },
+        { "name": "Jatiwaringin", "jenis": "Desa" },
+        { "name": "Kedung Dalem", "jenis": "Desa" },
+        { "name": "Ketapang", "jenis": "Desa" },
+        { "name": "Marga Mulya", "jenis": "Desa" },
+        { "name": "Mauk Barat", "jenis": "Desa" },
+        { "name": "Mauk Timur", "jenis": "Kelurahan" },
+        { "name": "Sasak", "jenis": "Desa" },
+        { "name": "Tanjung Anom", "jenis": "Desa" },
+        { "name": "Tegal Kunir Kidul", "jenis": "Desa" },
+        { "name": "Tegal Kunir Lor", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "pasar-kemis",
+      "name": "Pasar Kemis",
+      "wilayah_id": 4,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Gelam Jaya", "jenis": "Desa" },
+        { "name": "Kuta Baru", "jenis": "Kelurahan" },
+        { "name": "Kuta Jaya", "jenis": "Kelurahan" },
+        { "name": "Kutabumi", "jenis": "Kelurahan" },
+        { "name": "Pangadegan", "jenis": "Desa" },
+        { "name": "Pasar Kemis", "jenis": "Desa" },
+        { "name": "Sindangsari", "jenis": "Kelurahan" },
+        { "name": "Suka Asih", "jenis": "Desa" },
+        { "name": "Sukamantri", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "kemiri",
+      "name": "Kemiri",
+      "wilayah_id": 4,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Karang Anyar", "jenis": "Desa" },
+        { "name": "Kemiri", "jenis": "Desa" },
+        { "name": "Klebet", "jenis": "Desa" },
+        { "name": "Legok Suka Maju", "jenis": "Desa" },
+        { "name": "Lontar", "jenis": "Desa" },
+        { "name": "Patramanggala", "jenis": "Desa" },
+        { "name": "Ranca Labuh", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "kronjo",
+      "name": "Kronjo",
+      "wilayah_id": 4,
+      "desk_number": 4,
+      "villages": [
+        { "name": "Bakung", "jenis": "Desa" },
+        { "name": "Blukbuk", "jenis": "Desa" },
+        { "name": "Cirumpak", "jenis": "Desa" },
+        { "name": "Kronjo", "jenis": "Desa" },
+        { "name": "Muncung", "jenis": "Desa" },
+        { "name": "Pagedangan Ilir", "jenis": "Desa" },
+        { "name": "Pagedangan Udik", "jenis": "Desa" },
+        { "name": "Pagenjahan", "jenis": "Desa" },
+        { "name": "Pasilian", "jenis": "Desa" },
+        { "name": "Pasir", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "mekar-baru",
+      "name": "Mekar Baru",
+      "wilayah_id": 4,
+      "desk_number": 4,
+      "villages": [
+        { "name": "Cijeruk", "jenis": "Desa" },
+        { "name": "Gandaria", "jenis": "Desa" },
+        { "name": "Jenggot", "jenis": "Desa" },
+        { "name": "Kedaung", "jenis": "Desa" },
+        { "name": "Klutuk", "jenis": "Desa" },
+        { "name": "Kosambi Dalam", "jenis": "Desa" },
+        { "name": "Mekar Baru", "jenis": "Desa" },
+        { "name": "Waliwis", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "pakuhaji",
+      "name": "Pakuhaji",
+      "wilayah_id": 5,
+      "desk_number": 1,
+      "villages": [
+        { "name": "Bonisari", "jenis": "Desa" },
+        { "name": "Buaran Bambu", "jenis": "Desa" },
+        { "name": "Buaran Mangga", "jenis": "Desa" },
+        { "name": "Gaga", "jenis": "Desa" },
+        { "name": "Kalibaru", "jenis": "Desa" },
+        { "name": "Kiara Payung", "jenis": "Desa" },
+        { "name": "Kohod", "jenis": "Desa" },
+        { "name": "Kramat", "jenis": "Desa" },
+        { "name": "Laksana", "jenis": "Desa" },
+        { "name": "Paku Alam", "jenis": "Desa" },
+        { "name": "Pakuhaji", "jenis": "Kelurahan" },
+        { "name": "Rawa Boni", "jenis": "Desa" },
+        { "name": "Sukawali", "jenis": "Desa" },
+        { "name": "Surya Bahari", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "teluknaga",
+      "name": "Teluknaga",
+      "wilayah_id": 5,
+      "desk_number": 2,
+      "villages": [
+        { "name": "Babakan Asem", "jenis": "Desa" },
+        { "name": "Bojong Renged", "jenis": "Desa" },
+        { "name": "Kampung Besar", "jenis": "Desa" },
+        { "name": "Keboncau", "jenis": "Desa" },
+        { "name": "Kampung Melayu Barat", "jenis": "Desa" },
+        { "name": "Kampung Melayu Timur", "jenis": "Desa" },
+        { "name": "Lemo", "jenis": "Desa" },
+        { "name": "Muara", "jenis": "Desa" },
+        { "name": "Pangkalan", "jenis": "Desa" },
+        { "name": "Tanjung Burung", "jenis": "Desa" },
+        { "name": "Tanjung Pasir", "jenis": "Desa" },
+        { "name": "Tegal Angus", "jenis": "Desa" },
+        { "name": "Teluknaga", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "kosambi",
+      "name": "Kosambi",
+      "wilayah_id": 5,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Belimbing", "jenis": "Desa" },
+        { "name": "Cengklong", "jenis": "Desa" },
+        { "name": "Dadap", "jenis": "Kelurahan" },
+        { "name": "Jati Mulya", "jenis": "Desa" },
+        { "name": "Kosambi Barat", "jenis": "Kelurahan" },
+        { "name": "Kosambi Timur", "jenis": "Desa" },
+        { "name": "Rawa Burung", "jenis": "Desa" },
+        { "name": "Rawa Rengas", "jenis": "Desa" },
+        { "name": "Salembaran Jati", "jenis": "Desa" },
+        { "name": "Salembaran Jaya", "jenis": "Kelurahan" }
+      ]
+    },
+    {
+      "id": "sukadiri",
+      "name": "Sukadiri",
+      "wilayah_id": 5,
+      "desk_number": 3,
+      "villages": [
+        { "name": "Buaran Jati", "jenis": "Desa" },
+        { "name": "Gintung", "jenis": "Desa" },
+        { "name": "Karang Serang", "jenis": "Desa" },
+        { "name": "Kosambi", "jenis": "Desa" },
+        { "name": "Mekar Kondang", "jenis": "Desa" },
+        { "name": "Pekayon", "jenis": "Desa" },
+        { "name": "Rawa Kidang", "jenis": "Desa" },
+        { "name": "Sukadiri", "jenis": "Desa" }
+      ]
+    },
+    {
+      "id": "sepatan",
+      "name": "Sepatan",
+      "wilayah_id": 5,
+      "desk_number": 4,
+      "villages": [
+        { "name": "Karet", "jenis": "Desa" },
+        { "name": "Kayu Agung", "jenis": "Desa" },
+        { "name": "Kayu Bongkok", "jenis": "Desa" },
+        { "name": "Mekar Jaya", "jenis": "Desa" },
+        { "name": "Pisangan Jaya", "jenis": "Desa" },
+        { "name": "Pondok Jaya", "jenis": "Desa" },
+        { "name": "Sarakan", "jenis": "Desa" },
+        { "name": "Sepatan", "jenis": "Kelurahan" }
+      ]
+    },
+    {
+      "id": "sepatan-timur",
+      "name": "Sepatan Timur",
+      "wilayah_id": 5,
+      "desk_number": 4,
+      "villages": [
+        { "name": "Gempol Sari", "jenis": "Desa" },
+        { "name": "Jati Mulya", "jenis": "Desa" },
+        { "name": "Kampung Kelor", "jenis": "Desa" },
+        { "name": "Kedaung Barat", "jenis": "Desa" },
+        { "name": "Lebak Wangi", "jenis": "Desa" },
+        { "name": "Pondok Kelor", "jenis": "Desa" },
+        { "name": "Sangiang", "jenis": "Desa" },
+        { "name": "Tanah Merah", "jenis": "Desa" }
+      ]
+    }
+  ]
+}
